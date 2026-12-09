@@ -44,3 +44,5 @@ Each image record contains its sample ID, image path, categorical traits, numeri
 
 Traits include head, thorax, abdomen, waist, eye, antenna, mandible, leg, bristle density, and bristle length. Most dimensions receive small Gaussian scale variation within their category.
 
+Here’s a preview of the synthetic ant:
+![Image description](preview_ant.png)
