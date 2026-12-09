@@ -86,16 +86,14 @@ PY
 ```
 ## Supported models
 
-| Model ID | Notes |
-| --- | --- |
-| `Qwen/Qwen3.8-27B` | Default |
-| `google/gemma-4-31B-it` | Gemma 4 multimodal instruction model |
-| `zai-org/GLM-4.1V-9B-Base` | GLM backend |
-| `OpenGVLab/InternVL3_5-38B-Instruct` | Native InternVL chat backend; uses trusted remote code |
+| Model ID |
+| --- |
+| `Qwen/Qwen3.8-27B` |
+| `google/gemma-4-31B-it` |
+| `zai-org/GLM-4.1V-9B-Base` |
+| `OpenGVLab/InternVL3_5-38B-Instruct` |
 
-You can pass a local checkpoint directory using `--model_name_or_path`. The removed `Qwen/Qwen3.8-2.4T-A95B` model is rejected by the loader.
-
-Gemma uses `AutoModelForMultimodalLM`, as shown in its [model documentation](https://huggingface.co/google/gemma-4-31B-it?library=transformers). Actual inference depends on compatible installed libraries, checkpoint availability, and GPU memory; full GPU inference has not been validated as part of this project's recent changes.
+You can pass a local checkpoint directory using `--model_name_or_path`.
 
 ## Run inference
 
