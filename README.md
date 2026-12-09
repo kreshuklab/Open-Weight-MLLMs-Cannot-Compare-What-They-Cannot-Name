@@ -44,6 +44,3 @@ Each image record contains its sample ID, image path, categorical traits, numeri
 
 Traits include head, thorax, abdomen, waist, eye, antenna, mandible, leg, bristle density, and bristle length. Most dimensions receive small Gaussian scale variation within their category.
 
-An existing nonempty output directory is rejected unless `--overwrite` is supplied. 
-
-
